@@ -33,9 +33,9 @@ Filter the orders into two worksheets:
 
 ## Solution
 
-<img width="634" height="255" alt="image" src="https://github.com/user-attachments/assets/3d5e5e8f-8501-45f6-8b5f-6ce1eaf31f81" />
+<img width="630" height="255" alt="image" src="https://github.com/user-attachments/assets/3d5e5e8f-8501-45f6-8b5f-6ce1eaf31f81" />
 
-<img width="630" height="253" alt="image" src="https://github.com/user-attachments/assets/a30c2020-3c55-4b03-99e1-fa227b49d7fd" />
+<img width="630" height="255" alt="image" src="https://github.com/user-attachments/assets/a30c2020-3c55-4b03-99e1-fa227b49d7fd" />
 
 
 
