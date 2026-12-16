@@ -35,20 +35,23 @@ Filter the orders into two worksheets:
 
 <img width="634" height="255" alt="image" src="https://github.com/user-attachments/assets/3d5e5e8f-8501-45f6-8b5f-6ce1eaf31f81" />
 
-
+<img width="630" height="253" alt="image" src="https://github.com/user-attachments/assets/a30c2020-3c55-4b03-99e1-fa227b49d7fd" />
 
 
 
 ## Output
 
-| Product | Net Price | Toronto Price (including tax) | Calgary Price (including tax) |
-|---------|-----------|-------------------------------|-------------------------------|
-| 1       | $ 39.00   | $ 42.86                       | $ 42.49                       |
-| 2       | $ 47.00   | $ 51.65                       | $ 51.21                       |
-| 3       | $ 36.00   | $ 39.56                       | $ 39.22                       |
-| 4       | $ 29.00   | $ 31.87                       | $ 31.60                       |
-| 5       | $ 18.00   | $ 19.78                       | $ 19.61                       |
-| 6       | $ 32.00   | $ 35.17                       | $ 34.86                       |
+| Order ID | Date       | State | Total Amount |
+|----------|------------|-------|--------------|
+| 102      | 7/05/2018  | CA    | $ 890.00     |
+| 103      | 7/26/2018  | TX    | $ 1,430.00   |
+| 104      | 8/31/2018  | NY    | $ 775.00     |
+
+| Order ID | Date       | State | Total Amount |
+|----------|------------|-------|--------------|
+| 101      | 6/15/2018  | NY    | $ 1,250.00   |
+| 105      | 9/07/2018  | CA    | $ 1,620.00   |
+| 106      | 10/12/2018 | TX    | $ 985.00     |
 
 
 
