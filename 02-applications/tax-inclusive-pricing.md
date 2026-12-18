@@ -62,4 +62,4 @@ Calculate the tax-inclusive retail price for each product in both cities. The fo
 
 ## Source
 
-- [TestDome Excel Online Test - Tax Inclusive](https://www.testdome.com/tests/microsoft-excel-test/132)
+- [TestDome Excel Online Test](https://www.testdome.com/tests/microsoft-excel-test/132)
